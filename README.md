@@ -1,50 +1,78 @@
-# fQwQf's Profile
+# fQwQf
 
->*So, we beat on against the silence*  
->*Scream our lungs out to be heard*  
->*Our soul loud and clear*  
->— Default, *Can You Hear the Whistle Blow* (Can You Hear the Whistle Blow, 2020)  
+> *So, we beat on against the silence*  
+> *Scream our lungs out to be heard*  
+> *Our soul loud and clear*  
+> — Default, *Can You Hear the Whistle Blow* (Can You Hear the Whistle Blow, 2020)
 
-## 👋 Hi, I’m fQwQf  
-Welcome to my GitHub profile! I’m a University undergraduate, AI Researcher, and Full-Stack System Developer. My recent focus spans across LLM multi-agent architectures, psychology-grounded AI, compiler design, and low-level systems. I am also the CTO & co-founder of Jinqitrip Co., Ltd.  
+---
 
-## 🌟 Highlights  
-🏆 **Global 3rd Prize**, 2025 Soul AI Agent Competition (Technical Lead)  
-📝 **Author**, ACL 2026 Findings (PersonaForge)  
-🥇 **CTO and co-founder** of Jinqitrip Co., Ltd.  
-🥈 **Core Member & Contributor** at [LingmoOS](https://github.com/LingmoOS) & [MemeMeow-Studio](https://github.com/MemeMeow-Studio)  
+## Overview
 
-## 🚀 Featured Projects & Research
+I am an AI researcher and systems engineer. My research and development work focuses on the intersection of **operating system kernel architecture** and **cognitive / multi-agent AI systems**:
 
-### 🧠 LLM & Multi-Agent AI
-- **[PersonaForge](https://github.com/fQwQf/PersonaForge) | *ACL 2026 Findings***  
-  The official repository for our paper on PersonaForge. I designed a psychology-grounded dual-process architecture for personality-consistent LLM role-playing agents, bridging cognitive psychology with large language models.
+- **Systems & Architecture:** Modern hybrid kernel design, capability-based security, multi-architecture bring-up (RISC-V, ARM64, x86_64, LoongArch64), and POSIX compatibility.
+- **Cognitive Modeling & AI:** Psychology-grounded dual-process cognitive architectures, personality-consistent agent dynamics, and representation engineering.
 
-- **[ScrollWeaver](https://github.com/siruizou2005/ScrollWeaver) | *Global 3rd Prize, 2025 Soul AI Agent Competition***  
-  **Role: Technical Lead.** A multi-agent social simulation engine that transforms static texts (novels, lore docs) into interactive, living worlds.  
-  * **Architecture:** Orchestrator-Performer model where a world-director agent coordinates character agents with persistent memory, personality models, and autonomous social logic.  
-  * **Features:** Real-time 24×12 SVG world map, RAG-powered lore extraction, and exportable world state. *(Live demo: scrollweaver.harrycn.com)*  
-  * **Stack:** LangChain, FastAPI, WebSockets, ChromaDB, SQLite, D3.js, GPT/Claude.
+---
 
-### ⚙️ Compilers & Low-Level Systems
-- **[WHUP (High-level Unified Programming)](https://github.com/fQwQf/whup)**  
-  A custom programming language ecosystem centered around the WHU and HUST languages. This project includes the implementation of a custom compiler (`WHUPC`), a virtual machine (`WHUPVM`), and a runtime environment (`WHUPRUN`).
+## Highlights
 
-- **[Lingmo OS](https://github.com/LingmoOS) &[MemeMeow-Studio](https://github.com/MemeMeow-Studio)**  
-  Active contributor to **Lingmo OS**, a next-generation Linux distribution (contributing to system core components and C++/QML UI). Collaborator in the **MemeMeow ecosystem** (1.2k+ stars).
+- **Author**, [ACL 2026 Findings](https://github.com/fQwQf/PersonaForge) (*PersonaForge: Psychology-Grounded Role-Playing Agents*)
+- **Creator & Lead Developer**, [A20OS](https://github.com/fQwQf/A20OS) (*High-performance hybrid kernel, presented at [AOSCC 2026](https://github.com/fQwQf/a20os-aoscc2026-poster)*)
+- **Upstream Contributor**, [sudo](https://github.com/sudo-project/sudo) & [FreeRDP](https://github.com/FreeRDP/FreeRDP)
 
-## 📫 How to reach me  
- Please send me an email at <fQwQf6@outlook.com> or contact me on Telegram <https://t.me/fQwQf6>   
+---
 
-## 🤔 What is "fQwQf"?
-"fQwQf" has the following features:  
-1. **Palindrome**: It's the same forwards and backwards, symbolizing a closed loop.
-2. **All Consonants**: By using only consonants, the intent is to avoid treating it as a single pronounceable word, encouraging readers to say each letter individually.
-3. **Five Letters with "W" in the Middle**: This middle "W" could signify "double V," essentially embedding a pair within one letter. This may suggest, perhaps unintentionally, that fQwQf is not a tangible entity. There are philosophical and theological discussions on such notions, like nominalism and universals, but I won’t go into those complexities. 
+## Featured Systems & Research
 
-This username, in some ways, also reflects a **non-divine omniscient perspective**—a viewpoint that, as described by Italo Calvino in his narratives, seeks to describe the world without invoking divinity. Instead of addressing ultimate truths directly, Calvino’s strategy is to define by negation, saying what something is *not*, thereby drawing boundaries around the undefined.  
- 
-## ⚡ Fun fact  
-- I'm a fan of postcrossing. If you are interested in postcards, please contact me. BTW, my postcrossing profile is <https://www.postcrossing.com/user/fQwQf>.
-- My avatar is [SCP-2521](https://scp-wiki.wikidot.com/scp-2521).
-- My username is **in fact** from *Tutte le cosmicomiche* by Italo Calvino.
+### Operating Systems & Low-Level Architecture
+
+#### [A20OS](https://github.com/fQwQf/A20OS) — High-Performance Hybrid Kernel Operating System
+*Exploring the architectural boundary between monolithic throughput and capability-secure microkernel isolation.*
+
+- **Hybrid Micro-Architecture:** Performance-critical paths (scheduler, MM, VFS core, page cache, TCP/IP data plane) execute in kernel space for zero-overhead function calls; device drivers (virtio-blk, RTC, input) and file systems (FAT, ext4, ISO9660, NTFS read-only) operate as capability-isolated, crash-restartable user-space services via handles, VMO/VMAR containers, and IPC channels.
+- **Dual ABI Ecosystem:** Full compatibility with unmodified upstream `musl` toolchains via Linux ABI, paired with an asynchronous, capability-oriented A20 Native ABI.
+- **Multi-Architecture & Cluster Support:** In-tree support for RISC-V, ARM64, x86_64, LoongArch64, and embedded ARMv7-M across 18+ boards; unified distributed runtime spanning MCUs to multiprocessor servers.
+- **Presentation:** Featured at [AOSCC 2026](https://github.com/fQwQf/a20os-aoscc2026-poster).
+
+### AI & Cognitive Multi-Agent Systems
+
+#### [PersonaForge](https://github.com/fQwQf/PersonaForge) — ACL 2026 Findings
+*Official repository for PersonaForge.*
+
+- Proposes a psychology-grounded dual-process cognitive architecture for personality-consistent LLM role-playing agents.
+- Bridges formal personality theories with LLM reasoning mechanisms, decoupling explicit role prompts from implicit cognitive-affective processing.
+
+---
+
+## Upstream Contributions
+
+Contributions to foundational systems and open-source infrastructure:
+
+| Project | Subsystem | Description |
+| :--- | :--- | :--- |
+| **[sudo](https://github.com/sudo-project/sudo)** | Core Utility / Auth | Fixed `getusershell()` fallback handling for `/etc/shells` and dynamic array bounds management ([PR #601](https://github.com/sudo-project/sudo/pull/601)) |
+| **[FreeRDP](https://github.com/FreeRDP/FreeRDP)** | RemoteFX / Codec | Preserved trailing zero coefficients in the RLGR entropy encoder pipeline ([PR #14083](https://github.com/FreeRDP/FreeRDP/pull/14083)) |
+
+---
+
+## On the Handle "fQwQf"
+
+The moniker **fQwQf** originates from Italo Calvino’s *Tutte le cosmicomiche* (*The Complete Cosmicomics*), referencing the protean, timeless entity who observes and narrates the universe's evolution across states of matter and epochs.
+
+Structurally, the name embodies specific formal characteristics:
+- **Palindrome:** Symmetrical forwards and backwards, denoting an invariant, closed loop.
+- **Consonantal composition:** Devoid of vowels, it resists being spoken as a continuous word, requiring each letter to be enunciated individually.
+- **Central involution:** The middle "W" (*double V*) embeds a paired glyph within a single character.
+
+Epistemologically, it represents a **non-divine omniscient perspective**—an inquiry that describes reality without invoking transcendent absolutes. In keeping with Calvino's literary method, it defines by negation: drawing rigorous boundaries around the undefined by clarifying what a system is *not*.
+
+Complementing this, the profile avatar represents [SCP-2521](https://scp-wiki.wikidot.com/scp-2521) (••|•••••|••|•)—an entity that cannot be mediated through written language, further reinforcing communication through non-linguistic structures and definition by absence.
+
+---
+
+## Contact
+
+- **Email:** [fQwQf@fqwqf.xyz](mailto:fQwQf@fqwqf.xyz)
+- **Telegram:** [@fQwQf6](https://t.me/fQwQf6)
