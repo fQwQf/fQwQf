@@ -9,7 +9,7 @@
 
 ## Overview
 
-I am an AI researcher and systems engineer. My research and development work focuses on the intersection of **operating system kernel architecture** and **cognitive / multi-agent AI systems**:
+I am a student at Wuhan University. My research and development work focuses on the intersection of **operating system kernel architecture** and **cognitive AI systems**:
 
 - **Systems & Architecture:** Modern hybrid kernel design, capability-based security, multi-architecture bring-up (RISC-V, ARM64, x86_64, LoongArch64), and POSIX compatibility.
 - **Cognitive Modeling & AI:** Psychology-grounded dual-process cognitive architectures, personality-consistent agent dynamics, and representation engineering.
