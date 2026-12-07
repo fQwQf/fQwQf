@@ -20,7 +20,7 @@ I am a student at Wuhan University. My research and development work focuses on 
 
 - **Author**, [ACL 2026 Findings](https://github.com/fQwQf/PersonaForge) (*PersonaForge: Psychology-Grounded Role-Playing Agents*)
 - **Creator & Lead Developer**, [A20OS](https://github.com/fQwQf/A20OS) (*High-performance hybrid kernel, presented at [AOSCC 2026](https://github.com/fQwQf/a20os-aoscc2026-poster)*)
-- **Upstream Contributor**, [sudo](https://github.com/sudo-project/sudo) & [FreeRDP](https://github.com/FreeRDP/FreeRDP)
+- **Upstream Contributor**, [Linux Kernel](https://lore.kernel.org/all/?q=f:fQwQf@fqwqf.xyz) (*ASoC, Media, PHY, & HID*), [php-src](https://github.com/php/php-src), [sudo](https://github.com/sudo-project/sudo), [Tailscale](https://github.com/tailscale/tailscale), & [FreeRDP](https://github.com/FreeRDP/FreeRDP)
 
 ---
 
@@ -48,12 +48,15 @@ I am a student at Wuhan University. My research and development work focuses on 
 
 ## Upstream Contributions
 
-Contributions to foundational systems and open-source infrastructure:
+Contributions to foundational systems, kernel subsystems, compilers/runtimes, and open-source infrastructure:
 
-| Project | Subsystem | Description |
-| :--- | :--- | :--- |
-| **[sudo](https://github.com/sudo-project/sudo)** | Core Utility / Auth | Fixed `getusershell()` fallback handling for `/etc/shells` and dynamic array bounds management ([PR #601](https://github.com/sudo-project/sudo/pull/601)) |
-| **[FreeRDP](https://github.com/FreeRDP/FreeRDP)** | RemoteFX / Codec | Preserved trailing zero coefficients in the RLGR entropy encoder pipeline ([PR #14083](https://github.com/FreeRDP/FreeRDP/pull/14083)) |
+- **[Linux Kernel](https://lore.kernel.org/all/?q=f:fQwQf@fqwqf.xyz)** — Hardware bring-up and error-path fixes across multiple subsystems:
+  - *Accepted / Queued in maintainer trees:* ASoC (WCD audio codec IRQ handling), Media/V4L2 (Qualcomm CAMSS & VD55G1 sensor error recovery), and PHY (Qualcomm MIPI CSI-2 timing).
+  - *In review:* QSPI/SPI-HID touchpad driver bring-up (DMA isolation, `spi-mem` quad-I/O, fragmented report reassembly) and SoundWire IRQ lifecycle protection.
+- **[php-src](https://github.com/php/php-src/)** — Zend Optimizer / OPcache (DCE & SCCP optimization passes, runtime diagnostics)
+- **[sudo](https://github.com/sudo-project/sudo/)** — Core auth utilities, `cvtsudoers`, and bounds/memory safety
+- **[Tailscale](https://github.com/tailscale/tailscale/)** — Linux client & signal lifecycle handling
+- **[FreeRDP](https://github.com/FreeRDP/FreeRDP/)** — RemoteFX RLGR entropy encoder pipeline
 
 ---
 
