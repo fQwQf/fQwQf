@@ -3,6 +3,9 @@
 > *So, we beat on against the silence*  
 > *Scream our lungs out to be heard*  
 > *Our soul loud and clear*  
+> *I wanna love I wanna be loved*  
+> *Walls*  
+> *Break the walls in me*  
 > — Default, *Can You Hear the Whistle Blow* (Can You Hear the Whistle Blow, 2020)
 
 ---
@@ -20,7 +23,7 @@ I am a student at Wuhan University. My research and development work focuses on 
 
 - **Author**, [ACL 2026 Findings](https://github.com/fQwQf/PersonaForge) (*PersonaForge: Psychology-Grounded Role-Playing Agents*)
 - **Creator & Lead Developer**, [A20OS](https://github.com/fQwQf/A20OS) (*High-performance hybrid kernel, presented at [AOSCC 2026](https://github.com/fQwQf/a20os-aoscc2026-poster)*)
-- **Upstream Contributor**, [Linux Kernel](https://lore.kernel.org/all/?q=f:fQwQf@fqwqf.xyz) (*ASoC, Media, PHY, & HID*), [php-src](https://github.com/php/php-src), [sudo](https://github.com/sudo-project/sudo), [Tailscale](https://github.com/tailscale/tailscale), & [FreeRDP](https://github.com/FreeRDP/FreeRDP)
+- **Upstream Contributor**, [Linux Kernel](https://lore.kernel.org/all/?q=f:fQwQf@fqwqf.xyz) (*ASoC, Media, PHY, & HID*), [llama.cpp](https://github.com/ggml-org/llama.cpp), [php-src](https://github.com/php/php-src), [sudo](https://github.com/sudo-project/sudo), [Tailscale](https://github.com/tailscale/tailscale), & [FreeRDP](https://github.com/FreeRDP/FreeRDP)
 
 ---
 
@@ -39,7 +42,7 @@ I am a student at Wuhan University. My research and development work focuses on 
 ### AI & Cognitive Multi-Agent Systems
 
 #### [PersonaForge](https://github.com/fQwQf/PersonaForge) — ACL 2026 Findings
-*Official repository for PersonaForge.*
+*A psychology-grounded dual-process architecture for personality-consistent LLM role-playing agents.*
 
 - Proposes a psychology-grounded dual-process cognitive architecture for personality-consistent LLM role-playing agents.
 - Bridges formal personality theories with LLM reasoning mechanisms, decoupling explicit role prompts from implicit cognitive-affective processing.
@@ -53,6 +56,7 @@ Contributions to foundational systems, kernel subsystems, compilers/runtimes, an
 - **[Linux Kernel](https://lore.kernel.org/all/?q=f:fQwQf@fqwqf.xyz)** — Hardware bring-up and error-path fixes across multiple subsystems:
   - *Accepted / Queued in maintainer trees:* ASoC (WCD audio codec IRQ handling), Media/V4L2 (Qualcomm CAMSS & VD55G1 sensor error recovery), and PHY (Qualcomm MIPI CSI-2 timing).
   - *In review:* QSPI/SPI-HID touchpad driver bring-up (DMA isolation, `spi-mem` quad-I/O, fragmented report reassembly) and SoundWire IRQ lifecycle protection.
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp/)** — Flash Attention kernel scheduling & backend ops verification
 - **[php-src](https://github.com/php/php-src/)** — Zend Optimizer / OPcache (DCE & SCCP optimization passes, runtime diagnostics)
 - **[sudo](https://github.com/sudo-project/sudo/)** — Core auth utilities, `cvtsudoers`, and bounds/memory safety
 - **[Tailscale](https://github.com/tailscale/tailscale/)** — Linux client & signal lifecycle handling
